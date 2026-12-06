@@ -1,91 +1,25 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notably — Privacy Policy</title>
-<link rel="stylesheet" href="style.css" />
-</head>
-<body>
-<header class="site"><div class="wrap"><strong>Notably</strong> · Privacy Policy</div></header>
-<div class="wrap">
-  <h1>Privacy Policy</h1>
-  <p class="muted">Effective date: December 5, 2026</p>
-
-  <p>Notably (“we”, “us”, the “App”) is built privacy-first. This policy explains exactly what
-  data the App handles and what it does not. In plain terms: <strong>your recordings and
-  transcription stay on your device</strong>, and we never sell your data.</p>
-
-  <h2>1. On-device recording &amp; transcription</h2>
-  <ul>
-    <li><strong>Audio never leaves your device.</strong> Recording and speech-to-text transcription run entirely on your device using Apple’s on-device Speech framework.</li>
-    <li>Audio files, transcripts, notes, action items, and chat history are <strong>stored locally</strong> on your device only. We do not have a copy.</li>
-    <li>You can delete any recording, or all data, at any time in <em>Settings → Delete all data</em>.</li>
-  </ul>
-
-  <h2>2. AI notes &amp; chat (transcript text only)</h2>
-  <p>When you choose to generate AI notes (summary, key points, decisions, action items) or use
-  “ask this meeting” chat, the App sends the <strong>transcript text</strong> (not your audio) to our
-  processing service, which forwards it to a third-party large-language-model provider to produce
-  the result. We:</p>
-  <ul>
-    <li>send only the transcript text needed to produce your notes or answer;</li>
-    <li><strong>do not retain</strong> transcript text on our servers after the request is processed (it is not logged or stored);</li>
-    <li>never send your audio, your contacts, or your identity with these requests.</li>
-  </ul>
-  <p>If you never use AI notes or chat, no transcript text is ever transmitted off your device.</p>
-
-  <h2>3. Permissions we request</h2>
-  <ul>
-    <li><strong>Microphone</strong> — to record meetings, lectures, and voice memos.</li>
-    <li><strong>Speech Recognition</strong> — to transcribe your recordings on your device.</li>
-    <li><strong>Reminders</strong> (optional) — only if you choose to turn an action item into a system reminder.</li>
-  </ul>
-  <p>You can change these in the iOS Settings app at any time.</p>
-
-  <h2>4. Subscriptions &amp; purchases</h2>
-  <p>Subscriptions are processed by Apple through your App Store account. We do not receive or store
-  your payment details. Apple provides us with anonymous, aggregated subscription status so the App
-  can unlock premium features. See Apple’s privacy policy for how Apple handles purchases.</p>
-
-  <h2>5. Data we do <em>not</em> collect</h2>
-  <ul>
-    <li>We do not sell or rent your personal data to anyone.</li>
-    <li>We do not use your recordings, transcripts, or notes to train AI models.</li>
-    <li>We do not require an account, and we do not collect your name, email, or contacts to use the App.</li>
-  </ul>
-
-  <h2>6. Diagnostics and usage analytics</h2>
-  <p>Apple may provide us with anonymized crash and usage diagnostics if you opt in to share analytics
-  with developers in iOS Settings. This data is not linked to your identity and contains no recording
-  or transcript content.</p>
-  <p>To understand where the App helps and where people get stuck, the App sends anonymous usage events
-  to our Cloudflare-hosted backend — for example that onboarding was completed, a recording was started,
-  notes were generated, or a purchase succeeded or failed. Each event carries the event name, a random
-  identifier created on your device for this installation, a random session identifier, the app version
-  and the device language. Usage events never contain your recordings, transcripts, notes, names, email
-  or contacts; they are not linked to your identity and are not used for advertising or to track you
-  across apps or websites.</p>
-
-  <h2>7. Children</h2>
-  <p>Notably is not directed to children under 13, and we do not knowingly collect data from them.</p>
-
-  <h2>8. Your rights</h2>
-  <p>Because your content lives on your device, you are in control: you can view, edit, export, or
-  permanently delete it at any time within the App. To exercise any data request or ask a question,
-  contact us below.</p>
-
-  <h2>9. Changes</h2>
-  <p>We may update this policy; material changes will be reflected by the effective date above.</p>
-
-  <section id="secure-ai-processing-20261031"><h2>Secure AI processing and abuse prevention</h2>
-<p>In the security update, AI requests you choose to submit travel over HTTPS through our Cloudflare-hosted backend to Google Gemini. Our backend processes the submitted content and the generated response in memory without saving their contents.</p>
-<p>To authenticate the app, prevent abuse and control AI spending, the backend retains an opaque App Attest public key identifier and public key, assertion counters, short-lived challenge and rate-limit records, and usage totals. IP addresses are processed for connection security; our application rate-limit records use hashed values. These security records are separate from the content stored on your device and are not used for advertising or cross-app tracking. Public keys and counters are retained to verify future requests.</p>
-<p>Cloudflare provides backend hosting and network security. Google provides AI processing. Their handling of data is governed by their respective terms and privacy policies. Deleting local app content removes the on-device copy; it does not automatically remove the separate backend security records.</p></section>
-<h2>10. Contact</h2>
-  <p>Questions about privacy: <a href="mailto:tyln.76@outlook.com">tyln.76@outlook.com</a></p>
-
-  <footer>© 2026 Notably. All rights reserved. · <a href="terms.html">Terms of Use</a> · <a href="index.html">Support</a></footer>
-</div>
-</body>
-</html>
+<link rel="stylesheet" href="style.css"></head><body>
+<nav><a class="brand" href="./"><span class="dot"></span> Notably</a>
+<div class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></nav>
+<div class="wrap"><span class="tag">Privacy</span><h1>Privacy Policy</h1>
+<p class="small">Last updated: December 6, 2026</p>
+<p class="muted">Notably is built to respect your privacy. This policy explains what data the app
+handles and why. In short: we don't require an account, we don't sell your data, and we don't use
+it to train models.</p>
+<h2>What we handle</h2><p class='muted'>To provide the app's core feature, the following is handled:</p><ul class='muted'><li><strong>User Content (Audio Data)</strong> — not linked to you; not used for tracking; purpose: App Functionality.</li><li><strong>User Content (Other User Content)</strong> — not linked to you; not used for tracking; purpose: App Functionality.</li><li><strong>Identifiers (Device ID)</strong> — not linked to you; not used for tracking; purpose: Analytics.</li><li><strong>Purchases (Purchase History)</strong> — not linked to you; not used for tracking; purpose: App Functionality.</li><li><strong>Usage Data (Product Interaction)</strong> — not linked to you; not used for tracking; purpose: Analytics.</li></ul><div class='card muted'>Audio recordings and transcript text are sent to our AI provider (Google Gemini) for transcription and notes; processed in-request and not retained, and not used for tracking or training. Anonymous funnel events (random install ID, app version, locale) go to our own backend for product analytics. RevenueCat processes purchase history to unlock the subscription. Published in ASC 2026-12-06.</div>
+<h2>Third-party processing</h2>
+<p class="muted">When you use an AI feature, your input is sent securely to our processing service
+(and its AI provider) solely to produce your result. It is processed in the request and not retained,
+and is never used to train models.</p>
+<h2>Your choices</h2>
+<p class="muted">You control what you submit. On-device data can be deleted at any time from within
+the app or by removing the app.</p>
+<h2>Children</h2>
+<p class="muted">Notably is not directed to children under 13.</p>
+<h2>Contact</h2>
+<p class="muted">Questions or data requests? Email us at <a href="mailto:tyln.76@outlook.com">tyln.76@outlook.com</a> or reach us via our <a href="index.html">support page</a>.</p>
+</div><footer>© 2026 Notably</footer></body></html>
